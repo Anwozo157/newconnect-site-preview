@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>NewConnect — Enterprise Internet Across Washington, D.C., Maryland &amp; Virginia</title>
+    <meta name="description" content="Dedicated high-speed enterprise internet and sky-to-sky commercial connectivity for premier organizations and Class-A buildings across Washington, D.C., Maryland, and Northern Virginia.">
+    <meta name="theme-color" content="#06080D">
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Open Graph / iMessage / Slack / Microsoft Teams Executive Link Preview -->
+    <meta property="og:site_name" content="NewConnect">
+    <meta property="og:title" content="NewConnect — Enterprise Internet. Above the Street.">
+    <meta property="og:description" content="Dedicated enterprise connectivity uniting premier commercial towers and institutions across Washington, D.C., Maryland, and Northern Virginia.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter / X Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NewConnect — Enterprise Internet Across DC, MD &amp; VA">
+    <meta name="twitter:description" content="Dedicated high-speed enterprise connectivity across Washington, D.C., Maryland, and Northern Virginia. Installed rapidly, engineered for absolute continuity.">
+
+    <!-- Official NC Compact Badge SVG Favicon with Exact 3 Tapered Microwave Crescent Arcs -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 225'%3E%3Cdefs%3E%3ClinearGradient id='fg' x1='0%25' y1='15%25' x2='100%25' y2='85%25'%3E%3Cstop offset='0%25' stop-color='%230095FF'/%3E%3Cstop offset='48%25' stop-color='%230088FF'/%3E%3Cstop offset='100%25' stop-color='%230055D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='260' height='225' rx='54' fill='%2306080D'/%3E%3Cg transform='translate(-342, 4) scale(0.95)'%3E%3Cpath d='M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z' fill='url(%23fg)'/%3E%3Cpath d='M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z' fill='url(%23fg)'/%3E%3Cpath d='M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z' fill='url(%23fg)'/%3E%3C/g%3E%3Ctext x='130' y='192' text-anchor='middle' font-family='Georgia, serif' font-weight='700' font-size='114' letter-spacing='-4' fill='%23FFFFFF'%3ENC%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 225'%3E%3Crect width='260' height='225' rx='54' fill='%2306080D'/%3E%3Cg transform='translate(-342, 4) scale(0.95)'%3E%3Cpath d='M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z' fill='%230088FF'/%3E%3Cpath d='M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z' fill='%230072EE'/%3E%3Cpath d='M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z' fill='%230055D4'/%3E%3C/g%3E%3Ctext x='130' y='192' text-anchor='middle' font-family='Georgia, serif' font-weight='700' font-size='114' letter-spacing='-4' fill='%23FFFFFF'%3ENC%3C/text%3E%3C/svg%3E">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Three.js WebGL Engine for High-Depth 3D DMV Skyline & Radio Links -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Google Fonts: Source Serif 4 (Official Refined Logo Serif) & Inter (Apple Display Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons (Non-blocking fallback-safe icons paired with inline SVGs on critical paths) -->
+    <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', 'sans-serif'],
+                        serifBrand: ['"Source Serif 4"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        obsidian: '#06080D',
+                        obsidianDeep: '#0B111E',
+                        midnightNavy: '#121E31',
+                        deepBlue: '#0055D4',
+                        signalBlue: '#0088FF',
+                        alabaster: '#F4F6F9',
+                        slateMuted: '#7A8499',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --obsidian: #06080D;
+            --obsidian-deep: #0B111E;
+            --midnight-navy: #121E31;
+            --deep-blue: #0055D4;
+            --signal-blue: #0088FF;
+            --alabaster: #F4F6F9;
+        }
+
+        body {
+            background-color: var(--obsidian);
+            color: #FFFFFF;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+
+        /* ========================================================================= */
+        /* OFFICIAL REFINED NEWCONNECT LOGO & 3 AERODYNAMIC MICROWAVE SIGNAL ARCS     */
+        /* ========================================================================= */
+        .nc-logo {
+            display: inline-flex;
+            align-items: baseline;
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.028em;
+            line-height: 1;
+            padding-top: 0.44em; /* Prevents zero-clipping of the 3 microwave arcs */
+            user-select: none;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .nc-logo .nc-new,
+        .nc-logo .nc-connect {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.028em;
+            line-height: 1;
+        }
+
+        .nc-logo .nc-connect {
+            position: relative;
+            display: inline-block;
+        }
+
+        /* Exact em-anchored 3 Tapered Microwave Crescent Blades above 'Co' */
+        .nc-logo .nc-microwaves {
+            position: absolute;
+            left: 0.04em;
+            width: 1.38em;
+            top: -0.42em;
+            height: auto;
+            aspect-ratio: 240 / 116;
+            overflow: visible;
+            pointer-events: none;
+        }
+
+        /* Compact 'NC' Badge Lockup with 3 Tapered Microwave Crescent Blades */
+        .nc-badge-logo {
+            position: relative;
+            display: inline-flex;
+            align-items: baseline;
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-weight: 600;
+            letter-spacing: -0.035em;
+            line-height: 1;
+            padding-top: 0.46em;
+            user-select: none;
+            white-space: nowrap;
+        }
+
+        .nc-badge-logo .nc-badge-microwaves {
+            position: absolute;
+            left: 0.05em;
+            width: 1.44em;
+            top: 0.02em;
+            height: auto;
+            aspect-ratio: 240 / 116;
+            overflow: visible;
+            pointer-events: none;
+        }
+
+        /* Responsive Generous Optical Sizing for Navbar Logo */
+        .nc-logo-nav {
+            font-size: 1.38rem;
+        }
+        @media (min-width: 640px) {
+            .nc-logo-nav {
+                font-size: 1.65rem;
+            }
+        }
+
+        /* Monumental Apple Flagship Two-Tone Typography */
+        .apple-display {
+            font-weight: 600;
+            letter-spacing: -0.04em;
+            line-height: 1.04;
+        }
+        .apple-slate {
+            color: #7A8499;
+        }
+
+        /* Micro-tracked Uppercase Editorial Eyebrow */
+        .eyebrow-kicker {
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        /* Floating Translucent Glass Navbar */
+        .glass-nav {
+            background: rgba(6, 9, 17, 0.74);
+            backdrop-filter: saturate(185%) blur(24px);
+            -webkit-backdrop-filter: saturate(185%) blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.48);
+        }
+
+        /* Luxury Dark Glass Surface */
+        .luxury-glass-card {
+            background: linear-gradient(180deg, rgba(16, 24, 42, 0.80) 0%, rgba(10, 16, 29, 0.90) 100%);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 28px;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.52);
+            transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease, box-shadow 0.45s ease;
+        }
+        .luxury-glass-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(0, 136, 255, 0.30);
+            box-shadow: 0 36px 80px rgba(0, 22, 65, 0.56);
+        }
+
+        /* Light Architectural Prestige Card (#FFFFFF on #F4F6F9) */
+        .prestige-light-card {
+            background: #FFFFFF;
+            border-radius: 28px;
+            border: 1px solid rgba(18, 30, 49, 0.06);
+            box-shadow: 0 18px 45px rgba(18, 30, 49, 0.05);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+        }
+        .prestige-light-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 26px 60px rgba(18, 30, 49, 0.09);
+        }
+
+        /* Crisp Solid White Pill CTA */
+        .btn-apple-white {
+            background: #FFFFFF;
+            color: #050811;
+            font-weight: 600;
+            border-radius: 9999px;
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.14);
+            transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, box-shadow 0.25s ease;
+        }
+        .btn-apple-white:hover {
+            background: #F4F6F9;
+            transform: translateY(-1.5px);
+            box-shadow: 0 14px 38px rgba(255, 255, 255, 0.24);
+        }
+
+        /* Subtle Translucent Glass Pill CTA */
+        .btn-apple-glass {
+            background: rgba(255, 255, 255, 0.06);
+            color: #FFFFFF;
+            font-weight: 500;
+            border-radius: 9999px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            transition: all 0.25s ease;
+        }
+        .btn-apple-glass:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.28);
+        }
+
+        /* Bespoke SVG Micro-Animations for Bento Visuals */
+        @keyframes arcPulseTravel {
+            0% { stroke-dashoffset: 260; opacity: 0.2; }
+            45% { opacity: 1; }
+            100% { stroke-dashoffset: 0; opacity: 0.2; }
+        }
+        .bento-beam-pulse {
+            stroke-dasharray: 55 205;
+            animation: arcPulseTravel 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+        .bento-beam-pulse-delayed {
+            stroke-dasharray: 45 215;
+            animation: arcPulseTravel 3.2s cubic-bezier(0.4, 0, 0.2, 1) 1.1s infinite;
+        }
+
+        @keyframes waveBreath {
+            0%, 100% { opacity: 0.45; transform: translateY(0px); }
+            50% { opacity: 1; transform: translateY(-1.5px); }
+        }
+        .wave-pulse-1 { animation: waveBreath 2.6s ease-in-out infinite; }
+        .wave-pulse-2 { animation: waveBreath 2.6s ease-in-out 0.35s infinite; }
+        .wave-pulse-3 { animation: waveBreath 2.6s ease-in-out 0.7s infinite; }
+
+        /* Smooth Infinite Corridor Marquee */
+        @keyframes marqueeGlide {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .corridor-marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marqueeGlide 38s linear infinite;
+        }
+        .corridor-marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Form Input Focus Elegance */
+        .concierge-input {
+            background: rgba(255, 255, 255, 0.045);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 18px;
+            color: #FFFFFF;
+            transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .concierge-input:focus {
+            outline: none;
+            background: rgba(255, 255, 255, 0.075);
+            border-color: #0088FF;
+            box-shadow: 0 0 0 4px rgba(0, 136, 255, 0.16);
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Reduced Motion Accessibility Support */
+        @media (prefers-reduced-motion: reduce) {
+            *, ::before, ::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+            .corridor-marquee-track {
+                animation: none !important;
+            }
+        }
+
+        /* Executive Print Stylesheet for Confirmation Brief */
+        @media print {
+            body {
+                background: #FFFFFF !important;
+                color: #121E31 !important;
+            }
+            #dmv-3d-stage, header, #network, #trusted-by, #capabilities, #how-it-works, footer, .no-print {
+                display: none !important;
+            }
+            #quote {
+                padding: 0 !important;
+                border: none !important;
+            }
+            .luxury-glass-card {
+                background: #FFFFFF !important;
+                box-shadow: none !important;
+                border: 1px solid #121E31 !important;
+            }
+        }
+    </style>
+</head>
+<body class="selection:bg-signalBlue selection:text-white" style="padding-bottom:30px">
+<div role="note" class="no-print" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0055D4;color:#fff;text-align:center;font:500 12px/1.4 Inter,-apple-system,sans-serif;padding:6px 12px;">Design preview for internal review, not the official NewConnect website. Visit <a href="https://gonewconnect.com" style="color:#fff;text-decoration:underline">gonewconnect.com</a> for the live site.</div>
+
+    <!-- =================================================================== -->
+    <!-- AMBIENT FULL-VIEWPORT 3D DMV CONNECTIVITY STAGE (FIXED BACKDROP)    -->
+    <!-- =================================================================== -->
+    <div id="dmv-3d-stage" class="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+        <canvas id="dmv-webgl-canvas" class="w-full h-full block"></canvas>
+        <!-- Subtle Top & Bottom Cinema Vignette for Effortless Legibility -->
+        <div class="absolute inset-0 bg-gradient-to-b from-[#06080D]/80 via-transparent to-[#06080D]/92"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,transparent_25%,rgba(6,8,13,0.74)_100%)]"></div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- FROSTED GLASS FLOATING GLOBAL HEADER + MOBILE DRAWER                -->
+    <!-- =================================================================== -->
+    <header class="fixed top-4 inset-x-0 z-50 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto glass-nav rounded-full px-5 sm:px-8 h-[4.5rem] flex items-center justify-between">
+            <!-- Left: Official Dark Background Variation NewConnect + 3 Tapered Microwaves Logo -->
+            <a href="#network" class="nc-logo nc-logo-nav text-white focus:outline-none" aria-label="NewConnect Home">
+                <span class="nc-new text-white">New</span><span class="nc-connect text-white">
+                    <svg class="nc-microwaves" viewBox="364 12 240 116" overflow="visible" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="ncGradNavOuter" x1="0%" y1="20%" x2="100%" y2="80%">
+                                <stop offset="0%" stop-color="#0095FF"/>
+                                <stop offset="48%" stop-color="#0088FF"/>
+                                <stop offset="100%" stop-color="#0055D4"/>
+                            </linearGradient>
+                            <linearGradient id="ncGradNavMid" x1="0%" y1="20%" x2="100%" y2="80%">
+                                <stop offset="0%" stop-color="#0088FF"/>
+                                <stop offset="100%" stop-color="#0055D4"/>
+                            </linearGradient>
+                            <linearGradient id="ncGradNavInner" x1="0%" y1="20%" x2="100%" y2="80%">
+                                <stop offset="0%" stop-color="#199FFF"/>
+                                <stop offset="100%" stop-color="#0066E6"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#ncGradNavOuter)"/>
+                        <path d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#ncGradNavMid)"/>
+                        <path d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#ncGradNavInner)"/>
+                    </svg>Connect</span>
+            </a>
+
+            <!-- Center: Ultra-Clean Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-white/75" aria-label="Primary Navigation">
+                <a href="#network" class="hover:text-white transition">Network</a>
+                <a href="#trusted-by" class="hover:text-white transition">Trusted By</a>
+                <a href="#capabilities" class="hover:text-white transition">Why NewConnect</a>
+                <a href="#how-it-works" class="hover:text-white transition">Process</a>
+            </nav>
+
+            <!-- Right: Concierge Phone, Crisp White Pill CTA & Mobile Menu Toggle -->
+            <div class="flex items-center gap-2.5 sm:gap-4">
+                <a href="tel:8004363098" class="hidden lg:inline-flex items-center gap-1.5 text-xs font-medium text-white/70 hover:text-white transition">
+                    <svg class="w-3.5 h-3.5 text-signalBlue" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
+                    </svg>
+                    <span>800-436-3098</span>
+                </a>
+                <a href="#quote" class="btn-apple-white px-4 sm:px-5 py-2.5 text-xs sm:text-sm tracking-tight">
+                    Request a Quote
+                </a>
+                <button id="mobile-menu-btn" type="button" onclick="toggleMobileDrawer()" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle Navigation Menu" class="md:hidden w-10 h-10 rounded-full bg-white/[0.07] border border-white/15 flex items-center justify-center text-white hover:bg-white/15 transition cursor-pointer">
+                    <svg id="mobile-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="4" y1="8" x2="20" y2="8"/>
+                        <line x1="4" y1="16" x2="20" y2="16"/>
+                    </svg>
+                    <svg id="mobile-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                        <line x1="6" y1="18" x2="18" y2="6"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Sleek Floating Frosted Mobile Navigation Drawer -->
+        <div id="mobile-nav-drawer" class="hidden md:hidden max-w-6xl mx-auto mt-2.5 glass-nav rounded-3xl p-5 border border-white/10">
+            <nav class="flex flex-col space-y-1 text-sm font-medium text-white/85" aria-label="Mobile Navigation">
+                <a href="#network" onclick="closeMobileDrawer()" class="px-4 py-3 rounded-2xl hover:bg-white/[0.07] transition">Network</a>
+                <a href="#trusted-by" onclick="closeMobileDrawer()" class="px-4 py-3 rounded-2xl hover:bg-white/[0.07] transition">Trusted Across DC, MD &amp; VA</a>
+                <a href="#capabilities" onclick="closeMobileDrawer()" class="px-4 py-3 rounded-2xl hover:bg-white/[0.07] transition">Why NewConnect</a>
+                <a href="#how-it-works" onclick="closeMobileDrawer()" class="px-4 py-3 rounded-2xl hover:bg-white/[0.07] transition">3-Step Process</a>
+                <div class="pt-3 mt-2 border-t border-white/10 flex items-center justify-between px-4 py-2">
+                    <a href="tel:8004363098" class="inline-flex items-center gap-2 text-xs font-semibold text-signalBlue">
+                        <span>Call 800-436-3098</span>
+                    </a>
+                    <a href="#quote" onclick="closeMobileDrawer()" class="btn-apple-white px-4 py-2 text-xs">
+                        Request a Quote
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 1: FULL-BLEED INTERACTIVE 3D DMV SKYLINE & RADIO-LINK HERO  -->
+    <!-- =================================================================== -->
+    <main class="relative z-10">
+        <section id="network" class="relative min-h-screen flex flex-col justify-between pt-32 pb-12 sm:pt-40 sm:pb-16 px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto w-full my-auto">
+                <div class="max-w-3xl">
+                    <!-- Subtle Glass Eyebrow Pill with Official Compact 'NC' + 3 Microwaves Mini Crest -->
+                    <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-white/[0.06] border border-white/[0.12] backdrop-blur-md mb-8">
+                        <span class="nc-badge-logo text-[0.95rem] text-white leading-none" aria-hidden="true">
+                            <svg class="nc-badge-microwaves" viewBox="364 12 240 116" overflow="visible">
+                                <defs>
+                                    <linearGradient id="ncGradHeroCrest" x1="0%" y1="15%" x2="100%" y2="85%">
+                                        <stop offset="0%" stop-color="#0095FF"/>
+                                        <stop offset="50%" stop-color="#0088FF"/>
+                                        <stop offset="100%" stop-color="#0055D4"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#ncGradHeroCrest)"/>
+                                <path d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#ncGradHeroCrest)"/>
+                                <path d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#ncGradHeroCrest)"/>
+                            </svg><span>N</span><span class="text-signalBlue">C</span>
+                        </span>
+                        <span class="h-3.5 w-px bg-white/15"></span>
+                        <span class="eyebrow-kicker text-white/85">Washington, D.C. &middot; Maryland &middot; Virginia</span>
+                    </div>
+
+                    <!-- Commanding Apple/NewConnect Two-Tone Display Headline -->
+                    <h1 class="apple-display text-5xl sm:text-7xl lg:text-[5.35rem]">
+                        <span class="block text-white">Enterprise Internet.</span>
+                        <span class="block apple-slate mt-1">Above the street.</span>
+                    </h1>
+
+                    <!-- Effortless High-Trust Executive Subcopy -->
+                    <p class="text-white/75 text-lg sm:text-xl lg:text-[1.32rem] leading-relaxed max-w-2xl mt-7 font-light">
+                        Dedicated high-speed connectivity uniting premier organizations, institutions, and Class-A commercial buildings across D.C., Maryland, and Northern Virginia.
+                    </p>
+
+                    <!-- Primary & Secondary Pill CTAs -->
+                    <div class="mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="#quote" class="btn-apple-white px-8 py-4 text-sm sm:text-base inline-flex items-center justify-center gap-2.5">
+                            <span>Request a Quote</span>
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="#trusted-by" class="btn-apple-glass px-8 py-4 text-sm sm:text-base inline-flex items-center justify-center gap-2">
+                            <span>Explore Our Network</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Floating Glass Region Camera Switcher Pill -->
+            <div class="max-w-6xl mx-auto w-full pt-12">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-3 sm:p-4 rounded-3xl bg-[#090F1E]/78 backdrop-blur-xl border border-white/[0.09]">
+                    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar" role="tablist" aria-label="3D Network Region Camera Switcher">
+                        <button type="button" onclick="glideRegion('overview')" id="reg-btn-overview" class="region-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-[#06080D] transition whitespace-nowrap cursor-pointer">
+                            Capital Region Overview
+                        </button>
+                        <button type="button" onclick="glideRegion('dc')" id="reg-btn-dc" class="region-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-white/70 hover:text-white transition whitespace-nowrap cursor-pointer">
+                            Washington, D.C.
+                        </button>
+                        <button type="button" onclick="glideRegion('md')" id="reg-btn-md" class="region-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-white/70 hover:text-white transition whitespace-nowrap cursor-pointer">
+                            Maryland
+                        </button>
+                        <button type="button" onclick="glideRegion('va')" id="reg-btn-va" class="region-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-white/70 hover:text-white transition whitespace-nowrap cursor-pointer">
+                            Northern Virginia
+                        </button>
+                    </div>
+
+                    <div class="hidden sm:flex items-center gap-2.5 pr-3 text-xs text-white/65">
+                        <span class="w-2 h-2 rounded-full bg-signalBlue animate-pulse"></span>
+                        <span id="region-caption">Seamless skyline connectivity uniting DC, Maryland, and Virginia</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION 2: ALABASTER PRESTIGE & SOCIAL PROOF (#F4F6F9)          -->
+        <!-- =============================================================== -->
+        <section id="trusted-by" class="relative bg-alabaster text-midnightNavy py-24 sm:py-32 rounded-t-[40px] sm:rounded-t-[56px] shadow-[0_-30px_80px_rgba(0,0,0,0.6)] overflow-hidden scroll-mt-16">
+            <!-- Subtle Background Compact 'NC' + 3 Microwaves Architectural Watermark -->
+            <div class="absolute -right-8 -top-6 opacity-[0.035] pointer-events-none select-none" aria-hidden="true">
+                <div class="nc-badge-logo text-[16rem] text-midnightNavy">
+                    <svg class="nc-badge-microwaves" viewBox="364 12 240 116" overflow="visible">
+                        <defs>
+                            <linearGradient id="ncGradWatermark" x1="0%" y1="15%" x2="100%" y2="85%">
+                                <stop offset="0%" stop-color="#0088FF"/>
+                                <stop offset="100%" stop-color="#0055D4"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#ncGradWatermark)"/>
+                        <path d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#ncGradWatermark)"/>
+                        <path d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#ncGradWatermark)"/>
+                    </svg><span>N</span><span class="text-deepBlue">C</span>
+                </div>
+            </div>
+
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+                <!-- Top Center Crown: Official Primary Horizontal NewConnect Lockup ('New' #121E31, 'Connect' #0055D4 + 3 Blue Microwaves) -->
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <div class="inline-flex justify-center mb-6">
+                        <span class="nc-logo text-[2.1rem] sm:text-[2.6rem]" role="img" aria-label="NewConnect">
+                            <span class="nc-new text-[#121E31]">New</span><span class="nc-connect text-[#0055D4]">
+                                <svg class="nc-microwaves" viewBox="364 12 240 116" overflow="visible" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="ncGradLightOuter" x1="0%" y1="20%" x2="100%" y2="80%">
+                                            <stop offset="0%" stop-color="#0095FF"/>
+                                            <stop offset="50%" stop-color="#0088FF"/>
+                                            <stop offset="100%" stop-color="#0055D4"/>
+                                        </linearGradient>
+                                        <linearGradient id="ncGradLightMid" x1="0%" y1="20%" x2="100%" y2="80%">
+                                            <stop offset="0%" stop-color="#0088FF"/>
+                                            <stop offset="100%" stop-color="#0055D4"/>
+                                        </linearGradient>
+                                        <linearGradient id="ncGradLightInner" x1="0%" y1="20%" x2="100%" y2="80%">
+                                            <stop offset="0%" stop-color="#0088FF"/>
+                                            <stop offset="100%" stop-color="#0062EA"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#ncGradLightOuter)"/>
+                                    <path d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#ncGradLightMid)"/>
+                                    <path d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#ncGradLightInner)"/>
+                                </svg>Connect</span>
+                        </span>
+                    </div>
+
+                    <div class="eyebrow-kicker text-deepBlue mb-3">Institutional Prestige</div>
+                    <h2 class="apple-display text-4xl sm:text-5xl lg:text-[3.5rem] text-midnightNavy">
+                        Trusted across the <span class="text-[#6E7B91]">Capital Region.</span>
+                    </h2>
+                    <p class="text-[#4A566B] text-base sm:text-lg max-w-2xl mx-auto mt-5 leading-relaxed">
+                        From flagship commercial towers on K Street to research campuses in Maryland and executive headquarters across Northern Virginia, leading organizations count on NewConnect.
+                    </p>
+                </div>
+
+                <!-- 3 High-Level Executive Trust Pillars -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
+                    <div class="prestige-light-card px-7 py-6 flex items-center justify-between gap-4">
+                        <div>
+                            <div class="text-lg sm:text-xl font-semibold text-midnightNavy tracking-tight">Dedicated Enterprise Circuits</div>
+                            <div class="text-xs font-medium text-[#647289] mt-1">Uncontended business-only bandwidth</div>
+                        </div>
+                        <span class="w-11 h-11 shrink-0 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center">
+                            <i class="ph-duotone ph-lightning text-xl"></i>
+                        </span>
+                    </div>
+
+                    <div class="prestige-light-card px-7 py-6 flex items-center justify-between gap-4">
+                        <div>
+                            <div class="text-lg sm:text-xl font-semibold text-midnightNavy tracking-tight">True Rooftop &amp; Fiber Redundancy</div>
+                            <div class="text-xs font-medium text-[#647289] mt-1">Independent skyward &amp; core diversity</div>
+                        </div>
+                        <span class="w-11 h-11 shrink-0 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center">
+                            <i class="ph-duotone ph-shield-check text-xl"></i>
+                        </span>
+                    </div>
+
+                    <div class="prestige-light-card px-7 py-6 flex items-center justify-between gap-4">
+                        <div>
+                            <div class="text-lg sm:text-xl font-semibold text-midnightNavy tracking-tight">24/7 Local D.C. Metro Support</div>
+                            <div class="text-xs font-medium text-[#647289] mt-1">Responsive Capital Region specialists</div>
+                        </div>
+                        <span class="w-11 h-11 shrink-0 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center">
+                            <i class="ph-duotone ph-headset text-xl"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Signature Lit Corridors Spotlight Strip -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mb-12">
+                    <div class="rounded-2xl bg-midnightNavy/[0.04] border border-midnightNavy/[0.07] px-5 py-4">
+                        <div class="text-[11px] font-semibold uppercase tracking-[0.14em] text-deepBlue">Washington, D.C.</div>
+                        <div class="text-sm font-semibold text-midnightNavy mt-1">K Street &amp; Downtown Core</div>
+                    </div>
+                    <div class="rounded-2xl bg-midnightNavy/[0.04] border border-midnightNavy/[0.07] px-5 py-4">
+                        <div class="text-[11px] font-semibold uppercase tracking-[0.14em] text-deepBlue">Maryland</div>
+                        <div class="text-sm font-semibold text-midnightNavy mt-1">Bethesda &amp; I-270 Corridor</div>
+                    </div>
+                    <div class="rounded-2xl bg-midnightNavy/[0.04] border border-midnightNavy/[0.07] px-5 py-4">
+                        <div class="text-[11px] font-semibold uppercase tracking-[0.14em] text-deepBlue">Northern Virginia</div>
+                        <div class="text-sm font-semibold text-midnightNavy mt-1">Tysons, Rosslyn &amp; Reston</div>
+                    </div>
+                    <div class="rounded-2xl bg-midnightNavy/[0.04] border border-midnightNavy/[0.07] px-5 py-4">
+                        <div class="text-[11px] font-semibold uppercase tracking-[0.14em] text-deepBlue">Waterfront &amp; East End</div>
+                        <div class="text-sm font-semibold text-midnightNavy mt-1">Capitol Hill &amp; The Wharf</div>
+                    </div>
+                </div>
+
+                <!-- Infinite Regional Corridor Marquee -->
+                <div class="mb-14 py-4 border-y border-midnightNavy/[0.08] overflow-hidden">
+                    <div class="corridor-marquee-track items-center gap-10 text-sm font-semibold tracking-tight text-midnightNavy/75">
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>K Street &amp; Downtown D.C.</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>Bethesda &amp; I-270 Corridor</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>Tysons, Rosslyn &amp; Northern Virginia</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>Capitol Hill &amp; The Wharf</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>Class-A Commercial Towers</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>National Associations &amp; Law Firms</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>Healthcare &amp; Research Campuses</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>Government Contractors &amp; Finance</span>
+                        <!-- Seamless Duplicate Set for Infinite Glide -->
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>K Street &amp; Downtown D.C.</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>Bethesda &amp; I-270 Corridor</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>Tysons, Rosslyn &amp; Northern Virginia</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>Capitol Hill &amp; The Wharf</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>Class-A Commercial Towers</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>National Associations &amp; Law Firms</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-deepBlue"></span>Healthcare &amp; Research Campuses</span>
+                        <span class="inline-flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-signalBlue"></span>Government Contractors &amp; Finance</span>
+                    </div>
+                </div>
+
+                <!-- 6 Authoritative Institutional Sector Bento Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-14">
+                    <div class="prestige-light-card p-7">
+                        <div class="w-10 h-10 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center mb-5">
+                            <i class="ph-duotone ph-buildings text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-midnightNavy tracking-tight">Class-A Commercial Towers</h3>
+                        <p class="text-sm text-[#546178] mt-2 leading-relaxed">
+                            Partnering with premier commercial real estate owners and property managers to deliver turn-key tenant and building connectivity.
+                        </p>
+                    </div>
+
+                    <div class="prestige-light-card p-7">
+                        <div class="w-10 h-10 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center mb-5">
+                            <i class="ph-duotone ph-scales text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-midnightNavy tracking-tight">National Associations &amp; Law Firms</h3>
+                        <p class="text-sm text-[#546178] mt-2 leading-relaxed">
+                            Trusted primary and diverse internet for D.C.’s flagship advocacy headquarters, global legal practices, and policy institutes.
+                        </p>
+                    </div>
+
+                    <div class="prestige-light-card p-7">
+                        <div class="w-10 h-10 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center mb-5">
+                            <i class="ph-duotone ph-pulse text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-midnightNavy tracking-tight">Healthcare &amp; Research Campuses</h3>
+                        <p class="text-sm text-[#546178] mt-2 leading-relaxed">
+                            Always-on high-capacity connectivity supporting medical groups, life-science corridors, and research institutions across MD, DC, and VA.
+                        </p>
+                    </div>
+
+                    <div class="prestige-light-card p-7">
+                        <div class="w-10 h-10 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center mb-5">
+                            <i class="ph-duotone ph-sparkle text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-midnightNavy tracking-tight">Hospitality &amp; Mixed-Use Destinations</h3>
+                        <p class="text-sm text-[#546178] mt-2 leading-relaxed">
+                            Powering luxury hotels, waterfront districts, executive conference centers, and flagship live-event venues.
+                        </p>
+                    </div>
+
+                    <div class="prestige-light-card p-7">
+                        <div class="w-10 h-10 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center mb-5">
+                            <i class="ph-duotone ph-bank text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-midnightNavy tracking-tight">Government Contractors &amp; Financial</h3>
+                        <p class="text-sm text-[#546178] mt-2 leading-relaxed">
+                            Resilient, high-trust connectivity engineered for mission-critical enterprises, defense advisors, and investment firms.
+                        </p>
+                    </div>
+
+                    <div class="prestige-light-card p-7">
+                        <div class="w-10 h-10 rounded-2xl bg-deepBlue/[0.08] text-deepBlue flex items-center justify-center mb-5">
+                            <i class="ph-duotone ph-globe-hemisphere-west text-xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-midnightNavy tracking-tight">Multi-Site Enterprises</h3>
+                        <p class="text-sm text-[#546178] mt-2 leading-relaxed">
+                            Seamlessly uniting regional headquarters and satellite offices across Washington, D.C., Suburban Maryland, and Northern Virginia.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Distinguished Client Endorsements -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                    <div class="rounded-[28px] bg-midnightNavy text-white p-7 flex flex-col justify-between shadow-xl">
+                        <p class="text-base font-medium leading-relaxed text-white/95">
+                            “NewConnect has proven their ability to deliver exceptional performance and earned our trust as our primary Internet provider.”
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-white/10">
+                            <div class="text-sm font-semibold text-white">National Restaurant Association</div>
+                            <div class="text-xs text-white/55 mt-0.5">Washington, D.C. Headquarters</div>
+                        </div>
+                    </div>
+
+                    <div class="prestige-light-card p-7 flex flex-col justify-between">
+                        <p class="text-base font-medium leading-relaxed text-midnightNavy">
+                            “Having true diversity for our organization was essential. Choosing NewConnect was effortless from day one.”
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-midnightNavy/[0.08]">
+                            <div class="text-sm font-semibold text-midnightNavy">American Federation of Teachers</div>
+                            <div class="text-xs text-[#6E7B91] mt-0.5">Capitol Hill, Washington, D.C.</div>
+                        </div>
+                    </div>
+
+                    <div class="prestige-light-card p-7 flex flex-col justify-between">
+                        <p class="text-base font-medium leading-relaxed text-midnightNavy">
+                            “Just days before move-in, we needed dedicated business internet. NewConnect had our office connected the very next day.”
+                        </p>
+                        <div class="mt-6 pt-4 border-t border-midnightNavy/[0.08]">
+                            <div class="text-sm font-semibold text-midnightNavy">Greenwich Group International</div>
+                            <div class="text-xs text-[#6E7B91] mt-0.5">Downtown D.C. Executive Suite</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION 3: EFFORTLESS VISUAL CAPABILITIES (APPLE BENTO CARDS)   -->
+        <!-- =============================================================== -->
+        <section id="capabilities" class="relative bg-[#0B111E]/92 backdrop-blur-2xl py-24 sm:py-32 border-t border-white/[0.07] scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="max-w-2xl mb-16">
+                    <div class="eyebrow-kicker text-signalBlue mb-3">Why Organizations Choose NewConnect</div>
+                    <h2 class="apple-display text-4xl sm:text-5xl lg:text-[3.4rem]">
+                        <span class="block text-white">Modern connectivity.</span>
+                        <span class="block apple-slate mt-1">Without the wait.</span>
+                    </h2>
+                </div>
+
+                <!-- 3 Visual-First Luxury Apple Bento Cards (Zero Jargon) -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                    <!-- Card 1: Direct Sky-to-Sky Connectivity -->
+                    <div class="luxury-glass-card p-8 flex flex-col justify-between">
+                        <div class="h-44 rounded-2xl bg-[#06080D]/90 border border-white/[0.06] mb-7 flex items-center justify-center overflow-hidden relative">
+                            <svg viewBox="0 0 320 160" class="w-full h-full" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="bentoWaveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#0055D4"/>
+                                        <stop offset="50%" stop-color="#0088FF"/>
+                                        <stop offset="100%" stop-color="#FFFFFF"/>
+                                    </linearGradient>
+                                    <linearGradient id="bentoCrest1" x1="0%" y1="20%" x2="100%" y2="80%">
+                                        <stop offset="0%" stop-color="#0095FF"/>
+                                        <stop offset="100%" stop-color="#0055D4"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect x="44" y="72" width="42" height="88" rx="4" fill="#0E1729" stroke="rgba(255,255,255,0.16)"/>
+                                <rect x="234" y="54" width="44" height="106" rx="4" fill="#0E1729" stroke="rgba(255,255,255,0.16)"/>
+                                <g transform="translate(8, 22) scale(0.16)">
+                                    <path class="wave-pulse-3" d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#bentoCrest1)"/>
+                                    <path class="wave-pulse-2" d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#bentoCrest1)"/>
+                                    <path class="wave-pulse-1" d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#bentoCrest1)"/>
+                                </g>
+                                <path d="M 65 72 Q 160 16 256 54" fill="none" stroke="rgba(0,136,255,0.22)" stroke-width="2"/>
+                                <path d="M 65 72 Q 160 16 256 54" fill="none" stroke="url(#bentoWaveGrad1)" stroke-width="2.8" stroke-linecap="round" class="bento-beam-pulse"/>
+                                <circle cx="65" cy="72" r="4.5" fill="#FFFFFF"/>
+                                <circle cx="256" cy="54" r="4.5" fill="#0088FF"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white tracking-tight">Direct Sky-to-Sky Connectivity</h3>
+                            <p class="text-sm text-white/65 mt-2.5 leading-relaxed">
+                                Elevated above the street to completely bypass road construction, dig disruptions, and underground single points of failure.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Rapid Building Turn-Up -->
+                    <div class="luxury-glass-card p-8 flex flex-col justify-between">
+                        <div class="h-44 rounded-2xl bg-[#06080D]/90 border border-white/[0.06] mb-7 flex items-center justify-center overflow-hidden relative">
+                            <svg viewBox="0 0 320 160" class="w-full h-full" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="bentoMicrowaves2" x1="0%" y1="15%" x2="100%" y2="85%">
+                                        <stop offset="0%" stop-color="#0095FF"/>
+                                        <stop offset="50%" stop-color="#0088FF"/>
+                                        <stop offset="100%" stop-color="#0055D4"/>
+                                    </linearGradient>
+                                </defs>
+                                <g transform="translate(-85, 18) scale(0.52)">
+                                    <path class="wave-pulse-3" d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#bentoMicrowaves2)"/>
+                                    <path class="wave-pulse-2" d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#bentoMicrowaves2)"/>
+                                    <path class="wave-pulse-1" d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#bentoMicrowaves2)"/>
+                                </g>
+                                <text x="160" y="130" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-size="10" font-weight="600" letter-spacing="2.4">RAPID BUILDING ACTIVATION</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white tracking-tight">Rapid Building Turn-Up</h3>
+                            <p class="text-sm text-white/65 mt-2.5 leading-relaxed">
+                                Bring dedicated enterprise service live in days or weeks—not months of waiting on municipal trenching permits.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Unbreakable Business Continuity -->
+                    <div class="luxury-glass-card p-8 flex flex-col justify-between">
+                        <div class="h-44 rounded-2xl bg-[#06080D]/90 border border-white/[0.06] mb-7 flex items-center justify-center overflow-hidden relative">
+                            <svg viewBox="0 0 320 160" class="w-full h-full" aria-hidden="true">
+                                <path d="M 42 114 Q 108 32 160 84" fill="none" stroke="rgba(0,136,255,0.24)" stroke-width="2"/>
+                                <path d="M 42 114 Q 108 32 160 84" fill="none" stroke="#0088FF" stroke-width="2.6" stroke-linecap="round" class="bento-beam-pulse"/>
+                                <path d="M 278 114 Q 212 32 160 84" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+                                <path d="M 278 114 Q 212 32 160 84" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" class="bento-beam-pulse-delayed"/>
+                                <circle cx="42" cy="114" r="4" fill="#0088FF"/>
+                                <circle cx="278" cy="114" r="4" fill="#FFFFFF"/>
+                                <circle cx="160" cy="84" r="16" fill="rgba(0,136,255,0.16)" stroke="#0088FF" stroke-width="1.5"/>
+                                <circle cx="160" cy="84" r="5.5" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white tracking-tight">Unbreakable Business Continuity</h3>
+                            <p class="text-sm text-white/65 mt-2.5 leading-relaxed">
+                                Purpose-built across D.C., Maryland, and Virginia for organizations that cannot afford a single minute offline.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION 4: SIMPLE 3-STEP EXECUTIVE PROCESS                      -->
+        <!-- =============================================================== -->
+        <section id="how-it-works" class="relative bg-[#06080D]/88 backdrop-blur-xl py-24 sm:py-32 border-t border-white/[0.06] scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <div class="eyebrow-kicker text-signalBlue mb-3">Simple Executive Process</div>
+                    <h2 class="apple-display text-4xl sm:text-5xl lg:text-[3.4rem]">
+                        <span class="text-white">Three simple steps.</span>
+                        <span class="block apple-slate mt-1">Effortlessly connected.</span>
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+                    <!-- 01. Request a Quote -->
+                    <div class="luxury-glass-card p-8 sm:p-9 relative">
+                        <div class="flex items-center justify-between mb-8">
+                            <span class="text-xs font-semibold tracking-[0.2em] uppercase text-signalBlue">01. Step One</span>
+                            <span class="w-10 h-10 rounded-full bg-white/[0.05] border border-white/10 flex items-center justify-center text-white text-sm font-semibold">
+                                01
+                            </span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-white tracking-tight">Request a Quote</h3>
+                        <p class="text-white/65 text-sm sm:text-base mt-3 leading-relaxed">
+                            Share your building address and target timeline to receive clear, tailored enterprise pricing.
+                        </p>
+                    </div>
+
+                    <!-- 02. Complimentary Site Survey -->
+                    <div class="luxury-glass-card p-8 sm:p-9 relative">
+                        <div class="flex items-center justify-between mb-8">
+                            <span class="text-xs font-semibold tracking-[0.2em] uppercase text-signalBlue">02. Step Two</span>
+                            <span class="w-10 h-10 rounded-full bg-white/[0.05] border border-white/10 flex items-center justify-center text-white text-sm font-semibold">
+                                02
+                            </span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-white tracking-tight">Complimentary Site Survey</h3>
+                        <p class="text-white/65 text-sm sm:text-base mt-3 leading-relaxed">
+                            Our local Capital Region team coordinates directly with your property to verify your space at no cost.
+                        </p>
+                    </div>
+
+                    <!-- 03. Connected -->
+                    <div class="luxury-glass-card p-8 sm:p-9 relative">
+                        <div class="flex items-center justify-between mb-8">
+                            <span class="text-xs font-semibold tracking-[0.2em] uppercase text-signalBlue">03. Step Three</span>
+                            <span class="w-10 h-10 rounded-full bg-signalBlue/20 border border-signalBlue/40 flex items-center justify-center text-signalBlue">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </span>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-white tracking-tight">Connected</h3>
+                        <p class="text-white/65 text-sm sm:text-base mt-3 leading-relaxed">
+                            Dedicated enterprise internet delivered cleanly into your suite—ready for your entire organization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION 5: CONCIERGE QUOTE & SITE SURVEY REQUEST STUDIO         -->
+        <!-- =============================================================== -->
+        <section id="quote" class="relative pt-20 pb-24 sm:pt-28 sm:pb-32 px-4 sm:px-6 border-t border-white/[0.06] scroll-mt-16">
+            <div class="max-w-3xl mx-auto">
+                <div class="luxury-glass-card p-8 sm:p-12 md:p-14">
+                    <div id="concierge-form-wrapper">
+                        <div class="text-center max-w-xl mx-auto mb-9">
+                            <div class="eyebrow-kicker text-signalBlue mb-3">Concierge Quote Studio</div>
+                            <h2 class="apple-display text-3xl sm:text-5xl text-white">
+                                Let’s connect your building.
+                            </h2>
+                            <p class="text-white/65 text-sm sm:text-base mt-3.5 leading-relaxed">
+                                Share your location below. Our Capital Region team will prepare a tailored quote and schedule your complimentary site survey.
+                            </p>
+                        </div>
+
+                        <!-- Instant One-Click Sample Building Quick-Fill Chips for Live Presentation & Convenience -->
+                        <div class="mb-6">
+                            <div class="text-[11px] uppercase tracking-[0.14em] text-white/50 font-semibold mb-2.5 ml-1">Sample Capital Region Buildings (One-Click Fill)</div>
+                            <div class="flex flex-wrap gap-2">
+                                <button type="button" onclick="prefillSampleBuilding('1717 K St NW, Washington, DC 20006', 'dc')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/[0.05] hover:bg-white/[0.12] border border-white/10 text-white/80 hover:text-white transition cursor-pointer">
+                                    1717 K St NW &middot; D.C.
+                                </button>
+                                <button type="button" onclick="prefillSampleBuilding('800 Maine Ave SW, The Wharf, Washington, DC 20024', 'dc')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/[0.05] hover:bg-white/[0.12] border border-white/10 text-white/80 hover:text-white transition cursor-pointer">
+                                    The Wharf &middot; D.C.
+                                </button>
+                                <button type="button" onclick="prefillSampleBuilding('7200 Wisconsin Ave, Bethesda, MD 20814', 'md')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/[0.05] hover:bg-white/[0.12] border border-white/10 text-white/80 hover:text-white transition cursor-pointer">
+                                    7200 Wisconsin Ave &middot; Bethesda, MD
+                                </button>
+                                <button type="button" onclick="prefillSampleBuilding('1775 Tysons Blvd, Tysons, VA 22102', 'va')" class="px-3.5 py-1.5 rounded-full text-xs font-medium bg-white/[0.05] hover:bg-white/[0.12] border border-white/10 text-white/80 hover:text-white transition cursor-pointer">
+                                    1775 Tysons Blvd &middot; Tysons, VA
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Inline Validation Alert Banner (Zero browser alert()) -->
+                        <div id="form-error-banner" class="hidden mb-5 px-4 py-3 rounded-2xl bg-red-500/15 border border-red-400/30 text-xs text-red-200 font-medium"></div>
+
+                        <!-- Ultra-Clean Enterprise Quote Form -->
+                        <form id="concierge-quote-form" onsubmit="submitConciergeForm(event)" novalidate class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="q-org" class="block text-xs font-medium text-white/75 mb-2 ml-1">Organization Name <span class="text-signalBlue">*</span></label>
+                                    <input required id="q-org" name="organization" type="text" autocomplete="organization" placeholder="Potomac Capital Partners" class="concierge-input w-full px-4 py-3.5 text-sm placeholder:text-white/30"/>
+                                </div>
+                                <div>
+                                    <label for="q-name" class="block text-xs font-medium text-white/75 mb-2 ml-1">Your Name <span class="text-white/40">(Optional)</span></label>
+                                    <input id="q-name" name="contactName" type="text" autocomplete="name" placeholder="Alexandra Vance" class="concierge-input w-full px-4 py-3.5 text-sm placeholder:text-white/30"/>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="q-address" class="block text-xs font-medium text-white/75 mb-2 ml-1">Building Address / City (DC, MD, or VA) <span class="text-signalBlue">*</span></label>
+                                <input required id="q-address" name="buildingAddress" type="text" autocomplete="street-address" placeholder="1717 K St NW, Washington, DC" class="concierge-input w-full px-4 py-3.5 text-sm placeholder:text-white/30"/>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="q-email" class="block text-xs font-medium text-white/75 mb-2 ml-1">Work Email <span class="text-signalBlue">*</span></label>
+                                    <input required id="q-email" name="email" type="email" autocomplete="email" placeholder="avance@company.com" class="concierge-input w-full px-4 py-3.5 text-sm placeholder:text-white/30"/>
+                                </div>
+                                <div>
+                                    <label for="q-phone" class="block text-xs font-medium text-white/75 mb-2 ml-1">Phone Number <span class="text-signalBlue">*</span></label>
+                                    <input required id="q-phone" name="phone" type="tel" autocomplete="tel" placeholder="(202) 555-0190" class="concierge-input w-full px-4 py-3.5 text-sm placeholder:text-white/30"/>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="q-timeline" class="block text-xs font-medium text-white/75 mb-2 ml-1">Desired Timeline</label>
+                                <select id="q-timeline" name="timeline" class="concierge-input w-full px-4 py-3.5 text-sm bg-[#0C1323] text-white">
+                                    <option value="Immediate / Next 30 Days">Immediate / Within 30 Days</option>
+                                    <option value="Upcoming Move-In (30 - 90 Days)">Upcoming Move-In or Renewal (30 – 90 Days)</option>
+                                    <option value="Planning & Redundancy Evaluation (90+ Days)">Planning &amp; Redundancy Evaluation (90+ Days)</option>
+                                    <option value="Commercial Real Estate Portfolio Inquiry">Commercial Property / Portfolio Partnership</option>
+                                </select>
+                            </div>
+
+                            <div class="pt-4">
+                                <button id="quote-submit-btn" type="submit" class="btn-apple-white w-full py-4 px-8 text-sm sm:text-base flex items-center justify-center gap-2.5 cursor-pointer">
+                                    <span id="quote-submit-label">Request Quote &amp; Complimentary Site Survey</span>
+                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <p class="text-center text-xs text-white/50 pt-2">
+                                Prefer direct executive assistance? Call <a href="tel:8004363098" class="text-white/85 hover:text-white underline font-medium">800-436-3098</a>
+                            </p>
+                        </form>
+                    </div>
+
+                    <!-- Formatted Executive Quote & Site Survey Confirmation Brief (#F4F6F9 Light Surface) -->
+                    <div id="concierge-confirmation" class="hidden">
+                        <div class="rounded-[24px] bg-alabaster text-midnightNavy p-7 sm:p-10 space-y-6 shadow-2xl">
+                            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-5 border-b border-midnightNavy/10">
+                                <!-- Official Primary Horizontal Lockup on Light Surface -->
+                                <span class="nc-logo text-[1.7rem] sm:text-[2.0rem]" role="img" aria-label="NewConnect">
+                                    <span class="nc-new text-[#121E31]">New</span><span class="nc-connect text-[#0055D4]">
+                                        <svg class="nc-microwaves" viewBox="364 12 240 116" overflow="visible" aria-hidden="true">
+                                            <defs>
+                                                <linearGradient id="ncGradConfirm" x1="0%" y1="20%" x2="100%" y2="80%">
+                                                    <stop offset="0%" stop-color="#0095FF"/>
+                                                    <stop offset="50%" stop-color="#0088FF"/>
+                                                    <stop offset="100%" stop-color="#0055D4"/>
+                                                </linearGradient>
+                                            </defs>
+                                            <path d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#ncGradConfirm)"/>
+                                            <path d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#ncGradConfirm)"/>
+                                            <path d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#ncGradConfirm)"/>
+                                        </svg>Connect</span>
+                                </span>
+
+                                <span id="brief-ref-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-deepBlue/10 text-deepBlue text-xs font-semibold">
+                                    Brief Ready &middot; NC-2026
+                                </span>
+                            </div>
+
+                            <div class="space-y-2">
+                                <h3 class="text-2xl sm:text-3xl font-semibold text-midnightNavy tracking-tight">Executive Quote &amp; Site Survey Brief</h3>
+                                <p id="confirm-summary" class="text-sm text-[#4A566B] leading-relaxed"></p>
+                            </div>
+
+                            <!-- Structured Summary Grid -->
+                            <div class="rounded-2xl bg-white border border-midnightNavy/[0.08] p-5 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+                                <div>
+                                    <div class="text-[11px] uppercase tracking-[0.12em] text-[#6E7B91] font-semibold">Organization</div>
+                                    <div id="brief-org" class="text-sm font-semibold text-midnightNavy mt-0.5"></div>
+                                </div>
+                                <div>
+                                    <div class="text-[11px] uppercase tracking-[0.12em] text-[#6E7B91] font-semibold">Desired Timeline</div>
+                                    <div id="brief-timeline" class="text-sm font-semibold text-midnightNavy mt-0.5"></div>
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <div class="text-[11px] uppercase tracking-[0.12em] text-[#6E7B91] font-semibold">Target Building Address</div>
+                                    <div id="brief-address" class="text-sm font-semibold text-deepBlue mt-0.5"></div>
+                                </div>
+                                <div>
+                                    <div class="text-[11px] uppercase tracking-[0.12em] text-[#6E7B91] font-semibold">Primary Contact</div>
+                                    <div id="brief-contact" class="text-sm font-medium text-midnightNavy mt-0.5"></div>
+                                </div>
+                                <div>
+                                    <div class="text-[11px] uppercase tracking-[0.12em] text-[#6E7B91] font-semibold">Concierge Desk</div>
+                                    <div class="text-sm font-semibold text-midnightNavy mt-0.5">800-436-3098 &middot; gonewconnect.com</div>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons: Send via Email Client, Copy Brief, Print PDF, or Reset -->
+                            <div class="no-print flex flex-wrap items-center justify-between gap-3 pt-2">
+                                <div class="flex flex-wrap items-center gap-2.5">
+                                    <a id="brief-mailto-link" href="mailto:info@gonewconnect.com" class="px-5 py-2.5 rounded-full bg-deepBlue text-white text-xs sm:text-sm font-semibold hover:bg-midnightNavy transition inline-flex items-center gap-2">
+                                        <span>Dispatch via Email</span>
+                                    </a>
+                                    <button type="button" onclick="copyBriefToClipboard()" id="copy-brief-btn" class="px-4 py-2.5 rounded-full bg-midnightNavy/[0.07] hover:bg-midnightNavy/[0.13] text-midnightNavy text-xs sm:text-sm font-semibold transition cursor-pointer">
+                                        Copy Brief
+                                    </button>
+                                    <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-full bg-midnightNavy/[0.07] hover:bg-midnightNavy/[0.13] text-midnightNavy text-xs sm:text-sm font-semibold transition cursor-pointer">
+                                        Print / Save PDF
+                                    </button>
+                                </div>
+
+                                <button type="button" onclick="resetConciergeForm()" class="text-xs font-semibold text-[#546178] hover:text-midnightNavy underline cursor-pointer">
+                                    Submit Another Building
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION 6: REFINED EXECUTIVE FOOTER                             -->
+        <!-- =============================================================== -->
+        <footer class="relative z-10 border-t border-white/[0.08] bg-[#04060B]/95 py-14 px-4 sm:px-6">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+                <!-- Authoritative Dark Background Variation NewConnect + 3 Microwaves Logo -->
+                <div class="flex flex-col items-center md:items-start gap-2">
+                    <a href="#network" class="nc-logo text-[1.6rem] sm:text-[1.8rem] text-white focus:outline-none" aria-label="NewConnect Home">
+                        <span class="nc-new text-white">New</span><span class="nc-connect text-white">
+                            <svg class="nc-microwaves" viewBox="364 12 240 116" overflow="visible" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="ncGradFooter" x1="0%" y1="20%" x2="100%" y2="80%">
+                                        <stop offset="0%" stop-color="#0095FF"/>
+                                        <stop offset="50%" stop-color="#0088FF"/>
+                                        <stop offset="100%" stop-color="#0055D4"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M 372 64 C 408 33, 456 17, 504 20 C 568 24, 630 66, 572 116 C 608 72, 554 38, 498 34 C 456 31, 408 42, 372 64 Z" fill="url(#ncGradFooter)"/>
+                                <path d="M 388 79 C 416.1 54.2, 453.5 41.4, 491.0 43.8 C 540.9 47.0, 589.2 80.6, 544.0 120.6 C 572.1 85.4, 530.0 58.2, 486.3 55.0 C 453.5 52.6, 416.1 61.4, 388 79 Z" fill="url(#ncGradFooter)"/>
+                                <path d="M 405 93 C 425.2 75.0, 452.0 65.7, 478.9 67.5 C 514.8 69.8, 549.5 94.2, 517.0 123.2 C 537.2 97.7, 506.9 78.0, 475.6 75.6 C 452.0 73.9, 425.2 80.2, 405 93 Z" fill="url(#ncGradFooter)"/>
+                            </svg>Connect</span>
+                    </a>
+                    <span class="text-xs text-white/45">Washington, D.C. Metro Headquarters &middot; Serving DC, MD &amp; VA</span>
+                </div>
+
+                <!-- Direct Executive Contact Links -->
+                <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white/65">
+                    <a href="tel:8004363098" class="text-white/90 hover:text-white font-medium transition">800-436-3098</a>
+                    <span class="hidden sm:inline text-white/20">|</span>
+                    <a href="https://gonewconnect.com" class="hover:text-white transition">gonewconnect.com</a>
+                    <span class="hidden sm:inline text-white/20">|</span>
+                    <a href="mailto:info@gonewconnect.com" class="hover:text-white transition">info@gonewconnect.com</a>
+                    <span class="hidden sm:inline text-white/20">|</span>
+                    <a href="#quote" class="text-signalBlue hover:text-white font-medium transition">Request a Quote</a>
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-xs text-white/40">
+                    &copy; 2026 NewConnect. All rights reserved.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- PRODUCTION CONFIGURATION & INTERACTIVE 3D DMV SKYLINE ENGINE        -->
+    <!-- =================================================================== -->
+    <script>
+        /**
+         * PRODUCTION FORM ENDPOINT HOOK (GitHub Pages Ready):
+         * Paste a Formspree, HubSpot, Basin, or custom webhook URL here when ready
+         * (e.g. "https://formspree.io/f/your_form_id") for automatic POST submission.
+         */
+        window.NEWCONNECT_FORM_ENDPOINT = "";
+
+        const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let isStageVisible = true;
+        let latestBriefPlainText = "";
+
+        // Mobile Frosted Drawer Controls
+        function toggleMobileDrawer() {
+            const drawer = document.getElementById('mobile-nav-drawer');
+            const btn = document.getElementById('mobile-menu-btn');
+            const openIcon = document.getElementById('mobile-icon-open');
+            const closeIcon = document.getElementById('mobile-icon-close');
+            if (!drawer) return;
+
+            const isHidden = drawer.classList.contains('hidden');
+            if (isHidden) {
+                drawer.classList.remove('hidden');
+                openIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+                btn.setAttribute('aria-expanded', 'true');
+            } else {
+                closeMobileDrawer();
+            }
+        }
+
+        function closeMobileDrawer() {
+            const drawer = document.getElementById('mobile-nav-drawer');
+            const btn = document.getElementById('mobile-menu-btn');
+            const openIcon = document.getElementById('mobile-icon-open');
+            const closeIcon = document.getElementById('mobile-icon-close');
+            if (!drawer) return;
+
+            drawer.classList.add('hidden');
+            openIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+        }
+
+        // Region Camera Presets & Captions
+        const regionPresets = {
+            overview: {
+                camPos: { x: 0, y: 18, z: 38 },
+                lookAt: { x: 0, y: 2.5, z: 0 },
+                caption: 'Seamless skyline connectivity uniting DC, Maryland, and Virginia'
+            },
+            dc: {
+                camPos: { x: 2, y: 12.5, z: 22 },
+                lookAt: { x: 1.5, y: 3.5, z: 0 },
+                caption: 'Washington, D.C. — K Street, Downtown Core, Capitol Hill & The Wharf'
+            },
+            md: {
+                camPos: { x: -7, y: 13.5, z: 18 },
+                lookAt: { x: -8.5, y: 3.2, z: -9.5 },
+                caption: 'Maryland — Bethesda Metro Corridor, Chevy Chase & I-270'
+            },
+            va: {
+                camPos: { x: -16, y: 13, z: 23 },
+                lookAt: { x: -13.5, y: 3.5, z: 5.5 },
+                caption: 'Northern Virginia — Rosslyn, Tysons Corner & Reston'
+            }
+        };
+
+        let activeRegion = 'overview';
+
+        function glideRegion(regionKey) {
+            if (!regionPresets[regionKey]) return;
+            activeRegion = regionKey;
+
+            ['overview', 'dc', 'md', 'va'].forEach(key => {
+                const btn = document.getElementById('reg-btn-' + key);
+                if (!btn) return;
+                if (key === regionKey) {
+                    btn.className = 'region-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-[#06080D] transition whitespace-nowrap cursor-pointer';
+                } else {
+                    btn.className = 'region-pill px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-white/70 hover:text-white transition whitespace-nowrap cursor-pointer';
+                }
+            });
+
+            const cap = document.getElementById('region-caption');
+            if (cap) cap.textContent = regionPresets[regionKey].caption;
+        }
+
+        // Sample Building Quick-Fill for Live Executive Demo & Visitor Convenience
+        function prefillSampleBuilding(addressText, regionKey) {
+            const addrInput = document.getElementById('q-address');
+            const orgInput = document.getElementById('q-org');
+            if (addrInput) {
+                addrInput.value = addressText;
+                if (orgInput && !orgInput.value.trim()) {
+                    orgInput.focus();
+                } else {
+                    addrInput.focus();
+                }
+            }
+            if (regionKey && regionPresets[regionKey]) {
+                glideRegion(regionKey);
+            }
+        }
+
+        // Concierge Quote Validation & Submission (Supports Live Webhook + Instant Formatted Brief)
+        async function submitConciergeForm(event) {
+            event.preventDefault();
+            const errBanner = document.getElementById('form-error-banner');
+            const org = document.getElementById('q-org').value.trim();
+            const name = document.getElementById('q-name').value.trim();
+            const addr = document.getElementById('q-address').value.trim();
+            const email = document.getElementById('q-email').value.trim();
+            const phone = document.getElementById('q-phone').value.trim();
+            const timeline = document.getElementById('q-timeline').value;
+
+            const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+            if (!org || !addr || !emailValid || !phone) {
+                errBanner.textContent = 'Please enter your Organization Name, Building Address in DC/MD/VA, a valid Work Email, and Phone Number.';
+                errBanner.classList.remove('hidden');
+                return;
+            }
+            errBanner.classList.add('hidden');
+
+            const refCode = 'NC-' + Math.floor(100000 + Math.random() * 900000);
+            const contactDisplay = name ? `${name} (${email} · ${phone})` : `${email} · ${phone}`;
+            const submitBtn = document.getElementById('quote-submit-btn');
+            const submitLabel = document.getElementById('quote-submit-label');
+
+            // Optional Live Webhook POST if configured for GitHub Pages
+            if (window.NEWCONNECT_FORM_ENDPOINT && window.NEWCONNECT_FORM_ENDPOINT.trim() !== '') {
+                try {
+                    submitBtn.disabled = true;
+                    submitLabel.textContent = 'Submitting Request...';
+                    await fetch(window.NEWCONNECT_FORM_ENDPOINT, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                        body: JSON.stringify({
+                            reference: refCode,
+                            organization: org,
+                            contactName: name || 'Executive Inquiry',
+                            buildingAddress: addr,
+                            email: email,
+                            phone: phone,
+                            timeline: timeline,
+                            source: 'gonewconnect.com'
+                        })
+                    });
+                } catch (networkErr) {
+                    // Fail-safe: proceed cleanly to formatted Executive Brief with mailto/copy capability
+                } finally {
+                    submitBtn.disabled = false;
+                    submitLabel.textContent = 'Request Quote & Complimentary Site Survey';
+                }
+            }
+
+            // Populate Formatted Executive Brief
+            document.getElementById('brief-ref-badge').textContent = `Reference · ${refCode}`;
+            document.getElementById('brief-org').textContent = org;
+            document.getElementById('brief-timeline').textContent = timeline;
+            document.getElementById('brief-address').textContent = addr;
+            document.getElementById('brief-contact').textContent = contactDisplay;
+
+            const greetingName = name ? `, ${name}` : '';
+            document.getElementById('confirm-summary').textContent =
+                `Thank you${greetingName}. Your enterprise quote and complimentary site survey brief for ${org} is prepared below. Our Capital Region team serves D.C., Maryland, and Northern Virginia directly at 800-436-3098.`;
+
+            latestBriefPlainText = [
+                `NEWCONNECT — EXECUTIVE QUOTE & SITE SURVEY BRIEF (${refCode})`,
+                `Organization: ${org}`,
+                `Contact: ${contactDisplay}`,
+                `Building Address: ${addr}`,
+                `Desired Timeline: ${timeline}`,
+                `NewConnect Desk: 800-436-3098 | https://gonewconnect.com`
+            ].join('\n');
+
+            const subject = encodeURIComponent(`NewConnect Quote & Site Survey Request — ${org} (${addr})`);
+            const body = encodeURIComponent(latestBriefPlainText);
+            document.getElementById('brief-mailto-link').setAttribute('href', `mailto:info@gonewconnect.com?subject=${subject}&body=${body}`);
+
+            document.getElementById('concierge-form-wrapper').classList.add('hidden');
+            document.getElementById('concierge-confirmation').classList.remove('hidden');
+        }
+
+        // Clipboard Copy Helper (iFrame & GitHub Pages Safe)
+        function copyBriefToClipboard() {
+            if (!latestBriefPlainText) return;
+            const btn = document.getElementById('copy-brief-btn');
+            const tempArea = document.createElement('textarea');
+            tempArea.value = latestBriefPlainText;
+            tempArea.style.position = 'fixed';
+            tempArea.style.opacity = '0';
+            document.body.appendChild(tempArea);
+            tempArea.select();
+            try {
+                document.execCommand('copy');
+                btn.textContent = 'Copied to Clipboard';
+                setTimeout(() => { btn.textContent = 'Copy Brief'; }, 2200);
+            } catch (e) {
+                btn.textContent = 'Press Ctrl+C';
+            }
+            document.body.removeChild(tempArea);
+        }
+
+        function resetConciergeForm() {
+            document.getElementById('concierge-quote-form').reset();
+            document.getElementById('concierge-confirmation').classList.add('hidden');
+            document.getElementById('concierge-form-wrapper').classList.remove('hidden');
+        }
+
+        // Pause 3D Rendering When Browser Tab Is Hidden or Stage Offscreen for Battery/60fps Efficiency
+        document.addEventListener('visibilitychange', () => {
+            isStageVisible = !document.hidden;
+        });
+
+        // Initialize Museum-Grade Three.js 3D DMV Architectural Connectivity Simulation
+        function initDmv3DStage() {
+            const canvas = document.getElementById('dmv-webgl-canvas');
+            if (!canvas) return;
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        isStageVisible = entry.isIntersecting && !document.hidden;
+                    });
+                }, { threshold: 0.01 });
+                observer.observe(canvas);
+            }
+
+            try {
+                if (typeof THREE === 'undefined') throw new Error('Three.js unavailable');
+
+                const renderer = new THREE.WebGLRenderer({
+                    canvas: canvas,
+                    antialias: true,
+                    alpha: true,
+                    powerPreference: 'high-performance'
+                });
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+                renderer.setSize(window.innerWidth, window.innerHeight);
+
+                const scene = new THREE.Scene();
+                scene.fog = new THREE.FogExp2(0x06080d, 0.017);
+
+                const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 220);
+                camera.position.set(0, 18, 38);
+
+                const worldGroup = new THREE.Group();
+                scene.add(worldGroup);
+
+                // Lighting: Calm Luxury Architectural Illumination
+                const ambientLight = new THREE.AmbientLight(0x8bb8ff, 0.56);
+                scene.add(ambientLight);
+
+                const dirLight1 = new THREE.DirectionalLight(0x0088ff, 1.35);
+                dirLight1.position.set(18, 32, 22);
+                scene.add(dirLight1);
+
+                const dirLight2 = new THREE.DirectionalLight(0xffffff, 0.72);
+                dirLight2.position.set(-24, 20, -15);
+                scene.add(dirLight2);
+
+                // Subtle Regional Elevation Grid
+                const gridHelper = new THREE.GridHelper(110, 55, 0x16284c, 0x0c162b);
+                gridHelper.position.y = -0.05;
+                gridHelper.material.transparent = true;
+                gridHelper.material.opacity = 0.42;
+                worldGroup.add(gridHelper);
+
+                // Sleek Potomac River Ribbon Contour separating DC, MD, and Northern Virginia
+                const riverCurve = new THREE.CatmullRomCurve3([
+                    new THREE.Vector3(-26, 0.02, -22),
+                    new THREE.Vector3(-14, 0.02, -10),
+                    new THREE.Vector3(-6.5, 0.02, -1),
+                    new THREE.Vector3(-3.2, 0.02, 7.5),
+                    new THREE.Vector3(-1.0, 0.02, 18),
+                    new THREE.Vector3(-2.0, 0.02, 30)
+                ]);
+                const riverGeo = new THREE.TubeGeometry(riverCurve, 80, 0.85, 8, false);
+                riverGeo.scale(1.6, 0.04, 1);
+                const riverMat = new THREE.MeshBasicMaterial({
+                    color: 0x0055d4,
+                    transparent: true,
+                    opacity: 0.25
+                });
+                const riverMesh = new THREE.Mesh(riverGeo, riverMat);
+                worldGroup.add(riverMesh);
+
+                // Translucent Dark-Glass Architectural High-Rise Material
+                const towerMat = new THREE.MeshPhysicalMaterial({
+                    color: 0x0b1528,
+                    emissive: 0x040b18,
+                    metalness: 0.35,
+                    roughness: 0.18,
+                    transparent: true,
+                    opacity: 0.86
+                });
+
+                const edgeMatPrimary = new THREE.LineBasicMaterial({
+                    color: 0x0088ff,
+                    transparent: true,
+                    opacity: 0.44
+                });
+
+                const edgeMatSubtle = new THREE.LineBasicMaterial({
+                    color: 0x3b5988,
+                    transparent: true,
+                    opacity: 0.22
+                });
+
+                // Key Hub Towers across DC, Maryland, and Northern Virginia
+                const hubDefinitions = [
+                    // Washington, D.C. Cluster
+                    { x: 1.5, z: -0.5, w: 1.9, d: 1.9, h: 6.4 },
+                    { x: 5.2, z: 1.2,  w: 1.6, d: 1.6, h: 5.2 },
+                    { x: 3.4, z: 6.2,  w: 1.7, d: 1.5, h: 4.8 },
+                    { x: -1.6, z: -3.2, w: 1.5, d: 1.5, h: 5.5 },
+                    // Maryland Cluster
+                    { x: -8.5, z: -9.8, w: 1.8, d: 1.8, h: 6.8 },
+                    { x: -4.2, z: -12.5, w: 1.5, d: 1.5, h: 5.1 },
+                    { x: -12.5, z: -13.5, w: 1.6, d: 1.6, h: 5.6 },
+                    // Northern Virginia Cluster
+                    { x: -9.8, z: 3.6,  w: 1.9, d: 1.8, h: 7.2 },
+                    { x: -15.5, z: 6.8, w: 2.0, d: 1.9, h: 7.6 },
+                    { x: -21.0, z: 4.2, w: 1.8, d: 1.8, h: 6.1 }
+                ];
+
+                const ambientBlocks = [
+                    { x: 0.2, z: 2.0, w: 1.3, d: 1.3, h: 3.6 },
+                    { x: 3.6, z: -2.4, w: 1.4, d: 1.2, h: 3.9 },
+                    { x: 7.5, z: -1.0, w: 1.3, d: 1.4, h: 3.2 },
+                    { x: 6.8, z: 4.2, w: 1.5, d: 1.3, h: 3.5 },
+                    { x: 1.0, z: 8.5, w: 1.4, d: 1.4, h: 3.0 },
+                    { x: -6.2, z: -7.4, w: 1.3, d: 1.3, h: 3.8 },
+                    { x: -10.4, z: -7.5, w: 1.4, d: 1.3, h: 4.1 },
+                    { x: -7.4, z: -13.2, w: 1.3, d: 1.4, h: 3.4 },
+                    { x: -11.8, z: 5.8, w: 1.4, d: 1.4, h: 4.4 },
+                    { x: -13.4, z: 2.2, w: 1.3, d: 1.3, h: 3.9 },
+                    { x: -17.8, z: 8.8, w: 1.5, d: 1.4, h: 4.6 },
+                    { x: -18.4, z: 2.0, w: 1.3, d: 1.3, h: 3.7 },
+                    { x: 9.8, z: 2.5, w: 1.4, d: 1.4, h: 2.8 },
+                    { x: -2.5, z: -7.0, w: 1.2, d: 1.2, h: 3.1 }
+                ];
+
+                const rooftopAnchors = [];
+
+                function createBuilding(b, isPrimaryHub) {
+                    const geo = new THREE.BoxGeometry(b.w, b.h, b.d);
+                    const mesh = new THREE.Mesh(geo, towerMat);
+                    mesh.position.set(b.x, b.h / 2, b.z);
+                    worldGroup.add(mesh);
+
+                    const edges = new THREE.EdgesGeometry(geo);
+                    const line = new THREE.LineSegments(edges, isPrimaryHub ? edgeMatPrimary : edgeMatSubtle);
+                    line.position.copy(mesh.position);
+                    worldGroup.add(line);
+
+                    if (isPrimaryHub) {
+                        const topPos = new THREE.Vector3(b.x, b.h + 0.12, b.z);
+                        rooftopAnchors.push(topPos);
+
+                        const nodeGeo = new THREE.SphereGeometry(0.18, 16, 16);
+                        const nodeMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+                        const nodeMesh = new THREE.Mesh(nodeGeo, nodeMat);
+                        nodeMesh.position.copy(topPos);
+                        worldGroup.add(nodeMesh);
+
+                        const ringGeo = new THREE.RingGeometry(0.32, 0.44, 32);
+                        const ringMat = new THREE.MeshBasicMaterial({
+                            color: 0x0088ff,
+                            side: THREE.DoubleSide,
+                            transparent: true,
+                            opacity: 0.65
+                        });
+                        const ringMesh = new THREE.Mesh(ringGeo, ringMat);
+                        ringMesh.rotation.x = -Math.PI / 2;
+                        ringMesh.position.copy(topPos);
+                        worldGroup.add(ringMesh);
+                    }
+                }
+
+                hubDefinitions.forEach(b => createBuilding(b, true));
+                ambientBlocks.forEach(b => createBuilding(b, false));
+
+                // Luminous 3D Parabolic Microwave/Radio-Link Light Arcs & Silky Traveling Photon Pulses
+                const linkPairs = [
+                    [0, 1, 0x0088ff], [0, 2, 0x0088ff], [0, 3, 0xffffff], [1, 2, 0x0055d4],
+                    [3, 4, 0x0088ff], [0, 4, 0xffffff], [4, 5, 0x0088ff], [4, 6, 0x0055d4],
+                    [0, 7, 0x0088ff], [3, 7, 0xffffff], [2, 7, 0x0055d4], [7, 8, 0x0088ff],
+                    [8, 9, 0xffffff], [4, 8, 0x0055d4]
+                ];
+
+                const travelingPulses = [];
+
+                linkPairs.forEach((pair, idx) => {
+                    const start = rooftopAnchors[pair[0]];
+                    const end = rooftopAnchors[pair[1]];
+                    const colorHex = pair[2];
+
+                    const dist = start.distanceTo(end);
+                    const mid = new THREE.Vector3().addVectors(start, end).multiplyScalar(0.5);
+                    mid.y = Math.max(start.y, end.y) + dist * 0.22 + 1.1;
+
+                    const curve = new THREE.QuadraticBezierCurve3(start, mid, end);
+
+                    const arcPoints = curve.getPoints(56);
+                    const arcGeo = new THREE.BufferGeometry().setFromPoints(arcPoints);
+                    const arcMat = new THREE.LineBasicMaterial({
+                        color: colorHex,
+                        transparent: true,
+                        opacity: colorHex === 0xffffff ? 0.34 : 0.48
+                    });
+                    const arcLine = new THREE.Line(arcGeo, arcMat);
+                    worldGroup.add(arcLine);
+
+                    const pulseGeo = new THREE.SphereGeometry(0.13, 12, 12);
+                    const pulseMat = new THREE.MeshBasicMaterial({ color: idx % 3 === 0 ? 0xffffff : 0x4db8ff });
+                    const pulseMesh = new THREE.Mesh(pulseGeo, pulseMat);
+                    pulseMesh.position.copy(curve.getPoint(0.5));
+                    worldGroup.add(pulseMesh);
+
+                    travelingPulses.push({
+                        curve: curve,
+                        mesh: pulseMesh,
+                        speed: 0.14 + (idx % 5) * 0.025,
+                        offset: (idx * 0.19) % 1,
+                        reverse: idx % 2 === 1
+                    });
+                });
+
+                let pointerX = 0;
+                let pointerY = 0;
+                const currentLookAt = new THREE.Vector3(0, 2.5, 0);
+
+                window.addEventListener('mousemove', (e) => {
+                    if (prefersReducedMotion) return;
+                    pointerX = (e.clientX / window.innerWidth - 0.5) * 2;
+                    pointerY = (e.clientY / window.innerHeight - 0.5) * 2;
+                }, { passive: true });
+
+                const handleViewportResize = () => {
+                    const w = window.innerWidth;
+                    const h = window.innerHeight;
+                    camera.aspect = w / h;
+                    camera.updateProjectionMatrix();
+                    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+                    renderer.setSize(w, h);
+                };
+
+                window.addEventListener('resize', handleViewportResize);
+                if ('ResizeObserver' in window) {
+                    const stageEl = document.getElementById('dmv-3d-stage');
+                    if (stageEl) new ResizeObserver(handleViewportResize).observe(stageEl);
+                }
+
+                const clock = new THREE.Clock();
+
+                function animate3D() {
+                    requestAnimationFrame(animate3D);
+                    if (!isStageVisible) return;
+
+                    const elapsed = clock.getElapsedTime();
+                    const preset = regionPresets[activeRegion] || regionPresets.overview;
+
+                    const orbitOffset = prefersReducedMotion ? 0 : Math.sin(elapsed * 0.16) * 0.65;
+                    const orbitOffsetZ = prefersReducedMotion ? 0 : Math.cos(elapsed * 0.16) * 0.65;
+
+                    const targetX = preset.camPos.x + pointerX * 1.8 + orbitOffset;
+                    const targetY = preset.camPos.y - pointerY * 0.9;
+                    const targetZ = preset.camPos.z + orbitOffsetZ;
+
+                    camera.position.x += (targetX - camera.position.x) * 0.038;
+                    camera.position.y += (targetY - camera.position.y) * 0.038;
+                    camera.position.z += (targetZ - camera.position.z) * 0.038;
+
+                    currentLookAt.x += (preset.lookAt.x - currentLookAt.x) * 0.045;
+                    currentLookAt.y += (preset.lookAt.y - currentLookAt.y) * 0.045;
+                    currentLookAt.z += (preset.lookAt.z - currentLookAt.z) * 0.045;
+                    camera.lookAt(currentLookAt);
+
+                    if (!prefersReducedMotion) {
+                        travelingPulses.forEach(p => {
+                            let t = (elapsed * p.speed + p.offset) % 1;
+                            if (p.reverse) t = 1 - t;
+                            p.mesh.position.copy(p.curve.getPoint(t));
+                        });
+                    }
+
+                    renderer.render(scene, camera);
+                }
+
+                animate3D();
+            } catch (err) {
+                // High-Depth Architectural 2D Canvas Skyline Fallback (Works Offline or Without WebGL)
+                init2DFallbackStage(canvas);
+            }
+        }
+
+        function init2DFallbackStage(canvas) {
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return;
+
+            function resize() {
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                canvas.width = window.innerWidth * dpr;
+                canvas.height = window.innerHeight * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            const towers = [
+                { x: 0.14, y: 0.68, w: 38, h: 160 },
+                { x: 0.27, y: 0.56, w: 44, h: 210 },
+                { x: 0.42, y: 0.62, w: 40, h: 185 },
+                { x: 0.55, y: 0.50, w: 48, h: 240 },
+                { x: 0.70, y: 0.58, w: 42, h: 195 },
+                { x: 0.84, y: 0.64, w: 38, h: 170 }
+            ];
+            const links = [[0, 1], [1, 2], [1, 3], [2, 3], [3, 4], [4, 5], [2, 4]];
+            let t = 0;
+
+            function drawFallback() {
+                requestAnimationFrame(drawFallback);
+                if (!isStageVisible) return;
+                if (!prefersReducedMotion) t += 0.0045;
+
+                const w = window.innerWidth;
+                const h = window.innerHeight;
+                ctx.clearRect(0, 0, w, h);
+
+                // Architectural Towers
+                towers.forEach(tw => {
+                    const tx = tw.x * w - tw.w / 2;
+                    const ty = tw.y * h;
+                    ctx.fillStyle = 'rgba(11, 21, 40, 0.72)';
+                    ctx.strokeStyle = 'rgba(0, 136, 255, 0.34)';
+                    ctx.lineWidth = 1.2;
+                    ctx.fillRect(tx, ty, tw.w, tw.h);
+                    ctx.strokeRect(tx, ty, tw.w, tw.h);
+                });
+
+                // Parabolic Microwave Radio Arcs & Traveling Pulses
+                links.forEach((pair, idx) => {
+                    const a = { x: towers[pair[0]].x * w, y: towers[pair[0]].y * h };
+                    const b = { x: towers[pair[1]].x * w, y: towers[pair[1]].y * h };
+                    const cx = (a.x + b.x) / 2;
+                    const cy = Math.min(a.y, b.y) - 85 - (idx % 3) * 22;
+
+                    ctx.beginPath();
+                    ctx.moveTo(a.x, a.y);
+                    ctx.quadraticCurveTo(cx, cy, b.x, b.y);
+                    ctx.strokeStyle = idx % 2 === 0 ? 'rgba(0, 136, 255, 0.38)' : 'rgba(255, 255, 255, 0.24)';
+                    ctx.lineWidth = 1.6;
+                    ctx.stroke();
+
+                    // Rooftop Nodes
+                    [a, b].forEach(pt => {
+                        ctx.beginPath();
+                        ctx.arc(pt.x, pt.y, 3.2, 0, Math.PI * 2);
+                        ctx.fillStyle = '#0088FF';
+                        ctx.fill();
+                    });
+
+                    const u = (t + idx * 0.19) % 1;
+                    const px = (1 - u) * (1 - u) * a.x + 2 * (1 - u) * u * cx + u * u * b.x;
+                    const py = (1 - u) * (1 - u) * a.y + 2 * (1 - u) * u * cy + u * u * b.y;
+                    ctx.beginPath();
+                    ctx.arc(px, py, 3, 0, Math.PI * 2);
+                    ctx.fillStyle = '#FFFFFF';
+                    ctx.fill();
+                });
+            }
+            drawFallback();
+        }
+
+        window.addEventListener('load', initDmv3DStage);
+    </script>
+</body>
+</html>
