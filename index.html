@@ -335,6 +335,12 @@
                 border: 1px solid #121E31 !important;
             }
         }
+        /* Client logo wall: calm greyscale, full colour on hover */
+        .nc-client-tile { transition: box-shadow .3s ease, transform .3s ease; }
+        .nc-client-tile .nc-client-logo { filter: grayscale(100%); opacity: .72; mix-blend-mode: multiply; transition: filter .3s ease, opacity .3s ease; }
+        .nc-client-tile:hover { box-shadow: 0 12px 30px rgba(18,30,49,.08); transform: translateY(-2px); }
+        .nc-client-tile:hover .nc-client-logo { filter: none; opacity: 1; }
+        @media (hover: none) { .nc-client-tile .nc-client-logo { filter: none; opacity: 1; } }
     </style>
 </head>
 <body class="selection:bg-signalBlue selection:text-white" style="padding-bottom:30px">
@@ -712,19 +718,19 @@
                 <!-- Organizations That Choose NewConnect -->
                 <div class="mb-14 text-center">
                     <div class="eyebrow-kicker text-deepBlue mb-5">Organizations That Choose NewConnect</div>
-                    <div class="flex flex-wrap justify-center gap-2.5 max-w-4xl mx-auto">
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">National Restaurant Association</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">World Health Organization</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Pan American Health Organization</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Clark Construction</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">American Federation of Teachers</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Museum of the Bible</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Mapbox</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Marriott</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Hyatt</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Kimpton Hotels &amp; Restaurants</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Destination Hotels</span>
-                        <span class="px-4 py-2 rounded-full bg-white border border-midnightNavy/[0.08] text-sm font-semibold text-midnightNavy tracking-tight">Iron Workers International</span>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 max-w-5xl mx-auto">
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/national-restaurant-association.png" alt="National Restaurant Association" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/world-health-organization.png" alt="World Health Organization" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><span class="nc-client-logo text-center text-sm sm:text-[15px] font-semibold leading-snug text-[#0B5EA8] px-3">Pan American Health Organization</span></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/clark-construction.png" alt="Clark Construction" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/american-federation-of-teachers.jpg" alt="American Federation of Teachers" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/museum-of-the-bible.png" alt="Museum of the Bible" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/mapbox.png" alt="Mapbox" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/marriott.jpg" alt="Marriott" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/hyatt.jpg" alt="Hyatt" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/kimpton.png" alt="Kimpton Hotels &amp; Restaurants" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/destination-hotels.png" alt="Destination Hotels" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
+                        <div class="nc-client-tile h-24 sm:h-28 rounded-2xl bg-white border border-midnightNavy/[0.07] flex items-center justify-center"><img src="logos/iron-workers.jpg" alt="International Association of Bridge, Structural, Ornamental and Reinforcing Iron Workers" loading="lazy" class="nc-client-logo max-h-14 sm:max-h-16 max-w-[80%] w-auto object-contain"/></div>
                     </div>
                     <p class="text-xs text-[#6E7B91] mt-4">Along with hotels, restaurants, associations and businesses across the Capital Region.</p>
                 </div>
